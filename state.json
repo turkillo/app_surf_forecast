@@ -1,51 +1,44 @@
 {
-  "ultima_corrida": "2026-12-03",
+  "ultima_corrida": "2026-12-04",
   "observadas": [
     {
       "spot_id": "chapadmalal",
-      "desde": "2026-12-03",
-      "hasta": "2026-12-04",
-      "score": 68.32666666666667
+      "desde": "2026-12-04",
+      "hasta": "2026-12-06",
+      "score": 62.99611111111111
     },
     {
       "spot_id": "joaquina",
       "desde": "2026-12-04",
       "hasta": "2026-12-07",
-      "score": 51.56666666666666
+      "score": 54.541666666666664
     },
     {
       "spot_id": "la_barra",
-      "desde": "2026-12-03",
+      "desde": "2026-12-04",
       "hasta": "2026-12-06",
-      "score": 66.81111111111109
+      "score": 65.82222222222221
     },
     {
       "spot_id": "praia_do_rosa",
       "desde": "2026-12-04",
       "hasta": "2026-12-07",
-      "score": 55.976190476190474
+      "score": 69.57142857142857
     },
     {
       "spot_id": "punta_del_diablo",
-      "desde": "2026-12-03",
-      "hasta": "2026-12-04",
-      "score": 69.87777777777778
+      "desde": "2026-12-04",
+      "hasta": "2026-12-06",
+      "score": 77.55555555555554
     },
     {
       "spot_id": "saquarema",
       "desde": "2026-12-04",
       "hasta": "2026-12-07",
-      "score": 71.29861111111111
+      "score": 71.66666666666667
     }
   ],
   "alertadas": [
-    {
-      "spot_id": "santa_teresa",
-      "desde": "2026-10-31",
-      "hasta": "2026-11-03",
-      "score": 93.15873015873017,
-      "fecha_alerta": "2026-10-29"
-    },
     {
       "spot_id": "asia",
       "desde": "2026-11-02",
@@ -173,13 +166,6 @@
       "fecha_alerta": "2026-11-29"
     },
     {
-      "spot_id": "chapadmalal",
-      "desde": "2026-12-03",
-      "hasta": "2026-12-04",
-      "score": 66.24444444444445,
-      "fecha_alerta": "2026-11-29"
-    },
-    {
       "spot_id": "punta_del_diablo",
       "desde": "2026-12-03",
       "hasta": "2026-12-06",
@@ -220,9 +206,23 @@
       "hasta": "2026-12-07",
       "score": 51.56666666666666,
       "fecha_alerta": "2026-12-03"
+    },
+    {
+      "spot_id": "chapadmalal",
+      "desde": "2026-12-04",
+      "hasta": "2026-12-06",
+      "score": 62.99611111111111,
+      "fecha_alerta": "2026-12-04"
     }
   ],
-  "observadas_preaviso": [],
+  "observadas_preaviso": [
+    {
+      "spot_id": "chapadmalal",
+      "desde": "2026-12-11",
+      "hasta": "2026-12-12",
+      "score": 40.03194444444443
+    }
+  ],
   "preavisadas": [
     {
       "spot_id": "lobitos",
