@@ -1,41 +1,41 @@
 {
-  "ultima_corrida": "2026-12-04",
+  "ultima_corrida": "2026-12-05",
   "observadas": [
     {
       "spot_id": "chapadmalal",
-      "desde": "2026-12-04",
+      "desde": "2026-12-05",
       "hasta": "2026-12-06",
-      "score": 62.99611111111111
+      "score": 57.5
     },
     {
       "spot_id": "joaquina",
-      "desde": "2026-12-04",
+      "desde": "2026-12-05",
       "hasta": "2026-12-07",
-      "score": 54.541666666666664
+      "score": 55.71666666666667
     },
     {
       "spot_id": "la_barra",
-      "desde": "2026-12-04",
+      "desde": "2026-12-05",
       "hasta": "2026-12-06",
-      "score": 65.82222222222221
+      "score": 59.87777777777777
     },
     {
       "spot_id": "praia_do_rosa",
-      "desde": "2026-12-04",
-      "hasta": "2026-12-07",
-      "score": 69.57142857142857
+      "desde": "2026-12-05",
+      "hasta": "2026-12-06",
+      "score": 61.05142857142857
     },
     {
       "spot_id": "punta_del_diablo",
-      "desde": "2026-12-04",
+      "desde": "2026-12-05",
       "hasta": "2026-12-06",
-      "score": 77.55555555555554
+      "score": 56.94166666666667
     },
     {
       "spot_id": "saquarema",
-      "desde": "2026-12-04",
+      "desde": "2026-12-05",
       "hasta": "2026-12-07",
-      "score": 71.66666666666667
+      "score": 72.24444444444445
     }
   ],
   "alertadas": [
@@ -215,22 +215,8 @@
       "fecha_alerta": "2026-12-04"
     }
   ],
-  "observadas_preaviso": [
-    {
-      "spot_id": "chapadmalal",
-      "desde": "2026-12-11",
-      "hasta": "2026-12-12",
-      "score": 40.03194444444443
-    }
-  ],
+  "observadas_preaviso": [],
   "preavisadas": [
-    {
-      "spot_id": "lobitos",
-      "desde": "2026-11-02",
-      "hasta": "2026-11-04",
-      "score": 73.15625,
-      "fecha_alerta": "2026-10-26"
-    },
     {
       "spot_id": "praia_do_rosa",
       "desde": "2026-11-09",
