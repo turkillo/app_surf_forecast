@@ -1,19 +1,6 @@
 {
-  "ultima_corrida": "2026-12-06",
-  "observadas": [
-    {
-      "spot_id": "joaquina",
-      "desde": "2026-12-06",
-      "hasta": "2026-12-07",
-      "score": 55.07222222222223
-    },
-    {
-      "spot_id": "saquarema",
-      "desde": "2026-12-06",
-      "hasta": "2026-12-07",
-      "score": 73.31666666666668
-    }
-  ],
+  "ultima_corrida": "2026-12-07",
+  "observadas": [],
   "alertadas": [
     {
       "spot_id": "lobitos",
@@ -184,7 +171,14 @@
       "fecha_alerta": "2026-12-04"
     }
   ],
-  "observadas_preaviso": [],
+  "observadas_preaviso": [
+    {
+      "spot_id": "la_barra",
+      "desde": "2026-12-15",
+      "hasta": "2026-12-16",
+      "score": 45.00000000000001
+    }
+  ],
   "preavisadas": [
     {
       "spot_id": "praia_do_rosa",
