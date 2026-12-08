@@ -1,14 +1,7 @@
 {
-  "ultima_corrida": "2026-12-07",
+  "ultima_corrida": "2026-12-08",
   "observadas": [],
   "alertadas": [
-    {
-      "spot_id": "lobitos",
-      "desde": "2026-11-01",
-      "hasta": "2026-11-07",
-      "score": 79.50958333333334,
-      "fecha_alerta": "2026-11-01"
-    },
     {
       "spot_id": "asia",
       "desde": "2026-11-07",
@@ -171,14 +164,7 @@
       "fecha_alerta": "2026-12-04"
     }
   ],
-  "observadas_preaviso": [
-    {
-      "spot_id": "la_barra",
-      "desde": "2026-12-15",
-      "hasta": "2026-12-16",
-      "score": 45.00000000000001
-    }
-  ],
+  "observadas_preaviso": [],
   "preavisadas": [
     {
       "spot_id": "praia_do_rosa",
