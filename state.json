@@ -1,14 +1,14 @@
 {
-  "ultima_corrida": "2026-12-08",
-  "observadas": [],
-  "alertadas": [
+  "ultima_corrida": "2026-12-10",
+  "observadas": [
     {
-      "spot_id": "asia",
-      "desde": "2026-11-07",
-      "hasta": "2026-11-09",
-      "score": 81.13888888888889,
-      "fecha_alerta": "2026-11-05"
-    },
+      "spot_id": "la_barra",
+      "desde": "2026-12-11",
+      "hasta": "2026-12-12",
+      "score": 54.24722222222223
+    }
+  ],
+  "alertadas": [
     {
       "spot_id": "santa_teresa",
       "desde": "2026-11-09",
