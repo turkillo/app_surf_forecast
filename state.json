@@ -1,21 +1,20 @@
 {
-  "ultima_corrida": "2026-12-10",
+  "ultima_corrida": "2026-12-11",
   "observadas": [
+    {
+      "spot_id": "chapadmalal",
+      "desde": "2026-12-11",
+      "hasta": "2026-12-12",
+      "score": 55.584444444444436
+    },
     {
       "spot_id": "la_barra",
       "desde": "2026-12-11",
       "hasta": "2026-12-12",
-      "score": 54.24722222222223
+      "score": 51.92361111111111
     }
   ],
   "alertadas": [
-    {
-      "spot_id": "santa_teresa",
-      "desde": "2026-11-09",
-      "hasta": "2026-11-10",
-      "score": 62.16666666666666,
-      "fecha_alerta": "2026-11-08"
-    },
     {
       "spot_id": "lobitos",
       "desde": "2026-11-13",
@@ -162,17 +161,17 @@
       "hasta": "2026-12-06",
       "score": 62.99611111111111,
       "fecha_alerta": "2026-12-04"
+    },
+    {
+      "spot_id": "la_barra",
+      "desde": "2026-12-11",
+      "hasta": "2026-12-12",
+      "score": 51.92361111111111,
+      "fecha_alerta": "2026-12-11"
     }
   ],
   "observadas_preaviso": [],
   "preavisadas": [
-    {
-      "spot_id": "praia_do_rosa",
-      "desde": "2026-11-09",
-      "hasta": "2026-11-10",
-      "score": 55.0,
-      "fecha_alerta": "2026-11-02"
-    },
     {
       "spot_id": "lobitos",
       "desde": "2026-11-12",
