@@ -1,17 +1,11 @@
 {
-  "ultima_corrida": "2026-12-11",
+  "ultima_corrida": "2026-12-12",
   "observadas": [
-    {
-      "spot_id": "chapadmalal",
-      "desde": "2026-12-11",
-      "hasta": "2026-12-12",
-      "score": 55.584444444444436
-    },
     {
       "spot_id": "la_barra",
       "desde": "2026-12-11",
       "hasta": "2026-12-12",
-      "score": 51.92361111111111
+      "score": 59.033333333333324
     }
   ],
   "alertadas": [
