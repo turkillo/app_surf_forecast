@@ -1,13 +1,6 @@
 {
-  "ultima_corrida": "2026-12-12",
-  "observadas": [
-    {
-      "spot_id": "la_barra",
-      "desde": "2026-12-11",
-      "hasta": "2026-12-12",
-      "score": 59.033333333333324
-    }
-  ],
+  "ultima_corrida": "2026-12-13",
+  "observadas": [],
   "alertadas": [
     {
       "spot_id": "lobitos",
