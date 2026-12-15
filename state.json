@@ -1,5 +1,5 @@
 {
-  "ultima_corrida": "2026-12-14",
+  "ultima_corrida": "2026-12-15",
   "observadas": [],
   "alertadas": [
     {
@@ -159,13 +159,6 @@
   ],
   "observadas_preaviso": [],
   "preavisadas": [
-    {
-      "spot_id": "lobitos",
-      "desde": "2026-11-12",
-      "hasta": "2026-11-14",
-      "score": 63.7890625,
-      "fecha_alerta": "2026-11-05"
-    },
     {
       "spot_id": "lobitos",
       "desde": "2026-11-15",
