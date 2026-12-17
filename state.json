@@ -1,14 +1,7 @@
 {
-  "ultima_corrida": "2026-12-16",
+  "ultima_corrida": "2026-12-17",
   "observadas": [],
   "alertadas": [
-    {
-      "spot_id": "lobitos",
-      "desde": "2026-11-13",
-      "hasta": "2026-11-16",
-      "score": 64.71249999999999,
-      "fecha_alerta": "2026-11-12"
-    },
     {
       "spot_id": "santa_teresa",
       "desde": "2026-11-16",
@@ -159,13 +152,6 @@
   ],
   "observadas_preaviso": [],
   "preavisadas": [
-    {
-      "spot_id": "lobitos",
-      "desde": "2026-11-15",
-      "hasta": "2026-11-16",
-      "score": 50.2890625,
-      "fecha_alerta": "2026-11-08"
-    },
     {
       "spot_id": "huanchaco",
       "desde": "2026-11-23",
