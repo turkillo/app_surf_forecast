@@ -1,14 +1,7 @@
 {
-  "ultima_corrida": "2026-12-17",
+  "ultima_corrida": "2026-12-18",
   "observadas": [],
   "alertadas": [
-    {
-      "spot_id": "santa_teresa",
-      "desde": "2026-11-16",
-      "hasta": "2026-11-17",
-      "score": 64.86111111111113,
-      "fecha_alerta": "2026-11-16"
-    },
     {
       "spot_id": "chapadmalal",
       "desde": "2026-11-19",
