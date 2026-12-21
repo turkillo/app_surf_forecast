@@ -1,21 +1,7 @@
 {
-  "ultima_corrida": "2026-12-20",
+  "ultima_corrida": "2026-12-21",
   "observadas": [],
   "alertadas": [
-    {
-      "spot_id": "chapadmalal",
-      "desde": "2026-11-19",
-      "hasta": "2026-11-20",
-      "score": 64.14722222222223,
-      "fecha_alerta": "2026-11-16"
-    },
-    {
-      "spot_id": "la_barra",
-      "desde": "2026-11-19",
-      "hasta": "2026-11-20",
-      "score": 53.400000000000006,
-      "fecha_alerta": "2026-11-18"
-    },
     {
       "spot_id": "punta_de_lobos",
       "desde": "2026-11-25",
