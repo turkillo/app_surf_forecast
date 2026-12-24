@@ -1,6 +1,13 @@
 {
-  "ultima_corrida": "2026-12-23",
-  "observadas": [],
+  "ultima_corrida": "2026-12-24",
+  "observadas": [
+    {
+      "spot_id": "punta_de_lobos",
+      "desde": "2026-12-27",
+      "hasta": "2026-12-28",
+      "score": 66.53333333333337
+    }
+  ],
   "alertadas": [
     {
       "spot_id": "punta_de_lobos",
@@ -122,7 +129,20 @@
       "fecha_alerta": "2026-12-11"
     }
   ],
-  "observadas_preaviso": [],
+  "observadas_preaviso": [
+    {
+      "spot_id": "chapadmalal",
+      "desde": "2027-01-01",
+      "hasta": "2027-01-02",
+      "score": 47.916666666666664
+    },
+    {
+      "spot_id": "la_barra",
+      "desde": "2027-01-01",
+      "hasta": "2027-01-02",
+      "score": 44.5
+    }
+  ],
   "preavisadas": [
     {
       "spot_id": "huanchaco",
