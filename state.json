@@ -1,11 +1,11 @@
 {
-  "ultima_corrida": "2026-12-24",
+  "ultima_corrida": "2026-12-25",
   "observadas": [
     {
       "spot_id": "punta_de_lobos",
-      "desde": "2026-12-27",
-      "hasta": "2026-12-28",
-      "score": 66.53333333333337
+      "desde": "2026-12-29",
+      "hasta": "2026-12-31",
+      "score": 73.72916666666666
     }
   ],
   "alertadas": [
@@ -15,13 +15,6 @@
       "hasta": "2026-11-26",
       "score": 66.15138888888886,
       "fecha_alerta": "2026-11-20"
-    },
-    {
-      "spot_id": "buchupureo",
-      "desde": "2026-11-23",
-      "hasta": "2026-11-24",
-      "score": 72.625,
-      "fecha_alerta": "2026-11-21"
     },
     {
       "spot_id": "asia",
@@ -134,23 +127,10 @@
       "spot_id": "chapadmalal",
       "desde": "2027-01-01",
       "hasta": "2027-01-02",
-      "score": 47.916666666666664
-    },
-    {
-      "spot_id": "la_barra",
-      "desde": "2027-01-01",
-      "hasta": "2027-01-02",
-      "score": 44.5
+      "score": 46.576388888888886
     }
   ],
   "preavisadas": [
-    {
-      "spot_id": "huanchaco",
-      "desde": "2026-11-23",
-      "hasta": "2026-11-24",
-      "score": 91.71875,
-      "fecha_alerta": "2026-11-16"
-    },
     {
       "spot_id": "saquarema",
       "desde": "2026-11-27",
