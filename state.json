@@ -1,40 +1,26 @@
 {
-  "ultima_corrida": "2026-12-26",
+  "ultima_corrida": "2026-12-27",
   "observadas": [
     {
       "spot_id": "buchupureo",
-      "desde": "2026-12-31",
-      "hasta": "2027-01-01",
-      "score": 73.45138888888887
+      "desde": "2026-12-30",
+      "hasta": "2026-12-31",
+      "score": 72.06597222222223
     },
     {
       "spot_id": "punta_de_lobos",
       "desde": "2026-12-30",
       "hasta": "2026-12-31",
-      "score": 71.01805555555556
+      "score": 61.46944444444441
     }
   ],
   "alertadas": [
-    {
-      "spot_id": "punta_de_lobos",
-      "desde": "2026-11-25",
-      "hasta": "2026-11-26",
-      "score": 66.15138888888886,
-      "fecha_alerta": "2026-11-20"
-    },
     {
       "spot_id": "asia",
       "desde": "2026-11-22",
       "hasta": "2026-11-28",
       "score": 83.91666666666666,
       "fecha_alerta": "2026-11-22"
-    },
-    {
-      "spot_id": "chapadmalal",
-      "desde": "2026-11-25",
-      "hasta": "2026-11-26",
-      "score": 66.14444444444445,
-      "fecha_alerta": "2026-11-23"
     },
     {
       "spot_id": "la_barra",
@@ -55,13 +41,6 @@
       "desde": "2026-11-26",
       "hasta": "2026-11-28",
       "score": 58.362500000000004,
-      "fecha_alerta": "2026-11-25"
-    },
-    {
-      "spot_id": "lobitos",
-      "desde": "2026-11-25",
-      "hasta": "2026-11-26",
-      "score": 55.22916666666668,
       "fecha_alerta": "2026-11-25"
     },
     {
@@ -133,14 +112,21 @@
       "hasta": "2026-12-31",
       "score": 71.01805555555556,
       "fecha_alerta": "2026-12-26"
+    },
+    {
+      "spot_id": "buchupureo",
+      "desde": "2026-12-30",
+      "hasta": "2026-12-31",
+      "score": 72.06597222222223,
+      "fecha_alerta": "2026-12-27"
     }
   ],
   "observadas_preaviso": [
     {
-      "spot_id": "la_barra",
-      "desde": "2027-01-02",
-      "hasta": "2027-01-03",
-      "score": 50.09722222222222
+      "spot_id": "praia_do_rosa",
+      "desde": "2027-01-03",
+      "hasta": "2027-01-04",
+      "score": 41.452380952380956
     }
   ],
   "preavisadas": [
