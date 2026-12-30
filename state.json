@@ -1,45 +1,44 @@
 {
-  "ultima_corrida": "2026-12-29",
+  "ultima_corrida": "2026-12-30",
   "observadas": [
     {
       "spot_id": "buchupureo",
       "desde": "2026-12-30",
       "hasta": "2026-12-31",
-      "score": 72.77083333333333
+      "score": 74.0138888888889
     },
     {
       "spot_id": "chapadmalal",
-      "desde": "2027-01-02",
-      "hasta": "2027-01-03",
-      "score": 74.27777777777779
+      "desde": "2026-12-31",
+      "hasta": "2027-01-02",
+      "score": 75.05555555555554
     },
     {
       "spot_id": "joaquina",
       "desde": "2027-01-03",
       "hasta": "2027-01-04",
-      "score": 53.03888888888889
+      "score": 52.854166666666664
     },
     {
       "spot_id": "la_barra",
       "desde": "2027-01-02",
       "hasta": "2027-01-03",
-      "score": 56.82222222222222
+      "score": 60.58888888888888
+    },
+    {
+      "spot_id": "punta_de_lobos",
+      "desde": "2026-12-30",
+      "hasta": "2026-12-31",
+      "score": 68.2923611111111
     },
     {
       "spot_id": "punta_del_diablo",
       "desde": "2027-01-02",
       "hasta": "2027-01-03",
-      "score": 56.688888888888876
+      "score": 57.97222222222222
     }
   ],
   "alertadas": [
-    {
-      "spot_id": "saquarema",
-      "desde": "2026-11-27",
-      "hasta": "2026-11-29",
-      "score": 77.95277777777777,
-      "fecha_alerta": "2026-11-24"
-    },
     {
       "spot_id": "santa_teresa",
       "desde": "2026-11-29",
@@ -118,18 +117,32 @@
       "fecha_alerta": "2026-12-27"
     },
     {
-      "spot_id": "chapadmalal",
-      "desde": "2027-01-02",
-      "hasta": "2027-01-03",
-      "score": 74.27777777777779,
-      "fecha_alerta": "2026-12-29"
-    },
-    {
       "spot_id": "la_barra",
       "desde": "2027-01-02",
       "hasta": "2027-01-03",
       "score": 56.82222222222222,
       "fecha_alerta": "2026-12-29"
+    },
+    {
+      "spot_id": "chapadmalal",
+      "desde": "2026-12-31",
+      "hasta": "2027-01-02",
+      "score": 75.05555555555554,
+      "fecha_alerta": "2026-12-30"
+    },
+    {
+      "spot_id": "punta_del_diablo",
+      "desde": "2027-01-02",
+      "hasta": "2027-01-03",
+      "score": 57.97222222222222,
+      "fecha_alerta": "2026-12-30"
+    },
+    {
+      "spot_id": "joaquina",
+      "desde": "2027-01-03",
+      "hasta": "2027-01-04",
+      "score": 52.854166666666664,
+      "fecha_alerta": "2026-12-30"
     }
   ],
   "observadas_preaviso": [],
