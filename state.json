@@ -1,23 +1,17 @@
 {
-  "ultima_corrida": "2026-12-31",
+  "ultima_corrida": "2027-01-01",
   "observadas": [
     {
       "spot_id": "joaquina",
       "desde": "2027-01-03",
       "hasta": "2027-01-04",
-      "score": 53.36111111111111
+      "score": 52.949999999999996
     },
     {
       "spot_id": "la_barra",
       "desde": "2027-01-02",
       "hasta": "2027-01-03",
-      "score": 59.56666666666666
-    },
-    {
-      "spot_id": "punta_del_diablo",
-      "desde": "2027-01-02",
-      "hasta": "2027-01-03",
-      "score": 55.92777777777777
+      "score": 56.144444444444446
     }
   ],
   "alertadas": [
